@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+*.joblib
+model_metadata.json
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
+
+# rsconnect
+rsconnect-python/
+manifest.json
+posit-README.md
